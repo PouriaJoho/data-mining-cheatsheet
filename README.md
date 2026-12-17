@@ -3,6 +3,7 @@
 An interactive Persian (Farsi) cheat sheet for quick review and exam preparation, by [Medical Informatics Academy](https://t.me/BioMedical_Informatics_Academy).
 
 **Live demo:** https://PouriaJoho.github.io/data-mining-cheatsheet/
+
 <img width="1917" height="841" alt="data mining homepage" src="https://github.com/user-attachments/assets/2a127875-e8a3-48b6-97c0-8947df191e94" />
 
 
