@@ -1,23 +1,29 @@
-# Data Mining Cheat Sheet
+# Data Mining & Data Warehousing Cheat Sheet
 
-برگه تقلب تعاملی داده‌کاوی و انبار داده — [Medical Informatics Academy](https://t.me/BioMedical_Informatics_Academy)
+An interactive Persian (Farsi) cheat sheet for quick review and exam preparation, by [Medical Informatics Academy](https://t.me/BioMedical_Informatics_Academy).
 
-**نسخه‌ی زنده:** https://USERNAME.github.io/data-mining-cheatsheet/
+**Live demo:** https://PouriaJoho.github.io/data-mining-cheatsheet/
 
-## امکانات
-- جست‌وجو، فیلتر سطح اهمیت و ذخیره‌ی پیشرفت
-- فرمول‌ها، مثال‌های حل‌شده و نمایش زنده‌ی K-Means
-- قابل نصب (PWA) و قابل استفاده‌ی آفلاین
+## Features
+- Search and filtering by importance level
+- Review progress saved in your browser
+- Formulas, comparison tables and solved examples
+- Live K-Means clustering demo
+- Installable as an app (PWA), with offline support
+- Light and dark themes, mobile-friendly layout
 
-© تمامی حقوق محتوا محفوظ است.
+## Built with
+HTML, CSS and vanilla JavaScript. The page is generated from Markdown with a small Node.js script; formulas are pre-rendered with KaTeX.
 
-## انتشار در GitHub Pages
-همه‌ی فایل‌ها را در ریشه‌ی مخزن قرار دهید و در Settings → Pages شاخه‌ی main و پوشه‌ی root را انتخاب کنید.
+## Editing
+Content: `content.md`. Styles: `src/style.css`. Behavior: `src/app.js`.
 
-## ویرایش
-متن: `content.md`، ظاهر: `src/style.css`، رفتار: `src/app.js`. سپس:
+After editing, rebuild the site:
 
 ```
 npm install
 node build.js
 ```
+
+## License
+The content is © Medical Informatics Academy. All rights reserved. Third-party fonts and libraries keep their own licenses (see `vendor/`).
